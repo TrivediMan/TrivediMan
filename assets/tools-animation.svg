@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Animated AI, ML, Data Science and BI Tool Stack Marquee">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1a"/>
+      <stop offset="100%" stop-color="#0d152a"/>
+    </linearGradient>
+    <linearGradient id="tBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38e1c6" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#6c8cff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff7ad9" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070c1a" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#070c1a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d152a" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0d152a" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38e1c6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38e1c6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff7ad9" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="2" y="2" width="1196" height="216" rx="18"/>
+    </clipPath>
+    <clipPath id="trackClip">
+      <rect x="24" y="54" width="1152" height="148"/>
+    </clipPath>
+
+    <!-- Reusable tool pill sets for seamless infinite marquee loops (160px step * 10 = 1600px) -->
+    <g id="row1Set">
+      <!-- 1. Python -->
+      <g transform="translate(0, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#3776AB" stroke-opacity="0.65" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#3776AB" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#6ab0ff">Py</text>
+        <text x="44" y="25" class="lbl">Python</text>
+        <text x="44" y="39" class="sub">CORE LANG</text>
+      </g>
+      <!-- 2. TensorFlow -->
+      <g transform="translate(160, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#FF6F00" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#FF6F00" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ff9f4a">TF</text>
+        <text x="44" y="25" class="lbl">TensorFlow</text>
+        <text x="44" y="39" class="sub">DEEP LEARN</text>
+      </g>
+      <!-- 3. Keras -->
+      <g transform="translate(320, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#e04f5f" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#e04f5f" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ff7d8a">K</text>
+        <text x="44" y="25" class="lbl">Keras 3</text>
+        <text x="44" y="39" class="sub">NEURAL API</text>
+      </g>
+      <!-- 4. scikit-learn -->
+      <g transform="translate(480, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#F7931E" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#F7931E" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ffb35c">sk</text>
+        <text x="44" y="25" class="lbl">scikit-learn</text>
+        <text x="44" y="39" class="sub">ML MODELS</text>
+      </g>
+      <!-- 5. XGBoost -->
+      <g transform="translate(640, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#38e1c6" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#38e1c6" fill-opacity="0.2"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#38e1c6">XG</text>
+        <text x="44" y="25" class="lbl">XGBoost</text>
+        <text x="44" y="39" class="sub">BOOSTING</text>
+      </g>
+      <!-- 6. OpenCV -->
+      <g transform="translate(800, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#7c6cff" stroke-opacity="0.65" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#7c6cff" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#a99eff">CV</text>
+        <text x="44" y="25" class="lbl">OpenCV</text>
+        <text x="44" y="39" class="sub">VISION</text>
+      </g>
+      <!-- 7. YOLOv8 -->
+      <g transform="translate(960, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#00d9ff" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#00d9ff" fill-opacity="0.2"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#4de8ff">Y8</text>
+        <text x="44" y="25" class="lbl">YOLOv8</text>
+        <text x="44" y="39" class="sub">DETECTION</text>
+      </g>
+      <!-- 8. YuNet -->
+      <g transform="translate(1120, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#ff7ad9" stroke-opacity="0.55" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#ff7ad9" fill-opacity="0.2"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ff9fe3">YN</text>
+        <text x="44" y="25" class="lbl">YuNet</text>
+        <text x="44" y="39" class="sub">FACE AI</text>
+      </g>
+      <!-- 9. MobileNetV2 -->
+      <g transform="translate(1280, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#38e1c6" stroke-opacity="0.55" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#38e1c6" fill-opacity="0.2"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#6ef5df">MN</text>
+        <text x="44" y="25" class="lbl">MobileNetV2</text>
+        <text x="44" y="39" class="sub">TRANSFER</text>
+      </g>
+      <!-- 10. NLP / TF-IDF -->
+      <g transform="translate(1440, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#6c8cff" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#6c8cff" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#9db5ff">NL</text>
+        <text x="44" y="25" class="lbl">NLP / TF-IDF</text>
+        <text x="44" y="39" class="sub">TEXT ML</text>
+      </g>
+    </g>
+
+    <g id="row2Set">
+      <!-- 1. Pandas -->
+      <g transform="translate(0, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#6c8cff" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#6c8cff" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#9db5ff">pd</text>
+        <text x="44" y="25" class="lbl">Pandas</text>
+        <text x="44" y="39" class="sub">WRANGLING</text>
+      </g>
+      <!-- 2. NumPy -->
+      <g transform="translate(160, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#4dabcf" stroke-opacity="0.65" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#4dabcf" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#7bd3f0">np</text>
+        <text x="44" y="25" class="lbl">NumPy</text>
+        <text x="44" y="39" class="sub">ARRAYS</text>
+      </g>
+      <!-- 3. SciPy -->
+      <g transform="translate(320, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#8caae6" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#8caae6" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#b4caf5">sp</text>
+        <text x="44" y="25" class="lbl">SciPy</text>
+        <text x="44" y="39" class="sub">STATS</text>
+      </g>
+      <!-- 4. MySQL -->
+      <g transform="translate(480, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#00a6d6" stroke-opacity="0.65" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#00a6d6" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#4dd2f7">SQ</text>
+        <text x="44" y="25" class="lbl">MySQL</text>
+        <text x="44" y="39" class="sub">DATABASE</text>
+      </g>
+      <!-- 5. Power BI -->
+      <g transform="translate(640, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#f2c811" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#f2c811" fill-opacity="0.2"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ffe05c">BI</text>
+        <text x="44" y="25" class="lbl">Power BI</text>
+        <text x="44" y="39" class="sub">ANALYTICS</text>
+      </g>
+      <!-- 6. Tableau -->
+      <g transform="translate(800, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#e97627" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#e97627" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ff9f5c">Tb</text>
+        <text x="44" y="25" class="lbl">Tableau</text>
+        <text x="44" y="39" class="sub">VISUAL BI</text>
+      </g>
+      <!-- 7. Streamlit -->
+      <g transform="translate(960, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#ff4b4b" stroke-opacity="0.65" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#ff4b4b" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ff8282">St</text>
+        <text x="44" y="25" class="lbl">Streamlit</text>
+        <text x="44" y="39" class="sub">WEB APPS</text>
+      </g>
+      <!-- 8. Excel -->
+      <g transform="translate(1120, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#21a366" stroke-opacity="0.65" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#21a366" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#52d697">XL</text>
+        <text x="44" y="25" class="lbl">Excel</text>
+        <text x="44" y="39" class="sub">KPI SHEETS</text>
+      </g>
+      <!-- 9. Matplotlib / Seaborn -->
+      <g transform="translate(1280, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#38e1c6" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#38e1c6" fill-opacity="0.2"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#6ef5df">Pl</text>
+        <text x="44" y="25" class="lbl">Seaborn</text>
+        <text x="44" y="39" class="sub">PLOTTING</text>
+      </g>
+      <!-- 10. Jupyter / Git -->
+      <g transform="translate(1440, 0)">
+        <rect width="144" height="52" rx="12" fill="#101c34" stroke="#f37626" stroke-opacity="0.6" stroke-width="1.2"/>
+        <circle cx="24" cy="26" r="10" fill="#f37626" fill-opacity="0.22"/>
+        <text x="24" y="30" text-anchor="middle" class="ico" fill="#ffa363">Jp</text>
+        <text x="44" y="25" class="lbl">Jupyter</text>
+        <text x="44" y="39" class="sub">NOTEBOOKS</text>
+      </g>
+    </g>
+  </defs>
+
+  <style>
+    .hdr {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      fill: #38e1c6;
+    }
+    .hdrSub {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 1px;
+      fill: #7f94ba;
+    }
+    .lbl {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      fill: #edf3ff;
+    }
+    .sub {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+      font-size: 9px;
+      letter-spacing: 0.7px;
+      fill: #8498bc;
+    }
+    .ico {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+    }
+    .blink { animation: bl 1s steps(1) infinite; }
+    .scrollLeft { animation: marqueeLeft 28s linear infinite; }
+    .scrollRight { animation: marqueeRight 32s linear infinite; }
+    @keyframes bl { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes marqueeLeft {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-1600px); }
+    }
+    @keyframes marqueeRight {
+      from { transform: translateX(-1600px); }
+      to { transform: translateX(0px); }
+    }
+  </style>
+
+  <g clip-path="url(#outerClip)">
+    <rect width="1200" height="220" fill="url(#tBg)"/>
+
+    <!-- Top glowing sweep -->
+    <rect x="-260" y="2" width="260" height="2.5" fill="url(#sweep)">
+      <animate attributeName="x" values="-260;1200" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Header bar -->
+    <circle cx="32" cy="28" r="4" fill="#38e1c6">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="46" y="32" class="hdr">// ANIMATED TECH &amp; AI TOOLKIT<tspan class="blink">_</tspan></text>
+    <text x="1168" y="32" text-anchor="end" class="hdrSub">ML • DEEP LEARNING • CV • NLP • BI • DEPLOY</text>
+    <line x1="24" y1="45" x2="1176" y2="45" stroke="#1e2f52" stroke-width="1"/>
+
+    <!-- Scrolling Marquee Tracks -->
+    <g clip-path="url(#trackClip)">
+      <!-- Row 1: AI / ML / DL / CV (leftward) -->
+      <g transform="translate(24, 68)">
+        <g class="scrollLeft">
+          <use href="#row1Set" x="0" y="0"/>
+          <use href="#row1Set" x="1600" y="0"/>
+        </g>
+      </g>
+
+      <!-- Row 2: Data / BI / Deployment (rightward) -->
+      <g transform="translate(24, 138)">
+        <g class="scrollRight">
+          <use href="#row2Set" x="0" y="0"/>
+          <use href="#row2Set" x="1600" y="0"/>
+        </g>
+      </g>
+
+      <!-- Left and Right smooth edge fade -->
+      <rect x="24" y="54" width="110" height="148" fill="url(#fadeLeft)"/>
+      <rect x="1066" y="54" width="110" height="148" fill="url(#fadeRight)"/>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="216" rx="18" fill="none" stroke="url(#tBorder)" stroke-width="1.4"/>
+</svg>

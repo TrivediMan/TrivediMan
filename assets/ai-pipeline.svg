@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Animated AI and Data Science End-to-End Pipeline">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c1a"/>
+      <stop offset="100%" stop-color="#0c152b"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38e1c6"/>
+      <stop offset="50%" stop-color="#6c8cff"/>
+      <stop offset="100%" stop-color="#ff7ad9"/>
+    </linearGradient>
+    <filter id="pGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="flowTrack" d="M 122 109 L 1078 109"/>
+  </defs>
+
+  <style>
+    .pHdr {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      fill: #6c8cff;
+    }
+    .stepNum {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .stepTitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #edf3ff;
+    }
+    .stepSub {
+      font-family: 'Cascadia Code', 'Fira Code', ui-monospace, Consolas, monospace;
+      font-size: 10px;
+      fill: #8da2c6;
+    }
+    .s1 { animation: stepPop 5s ease-in-out 0s infinite; }
+    .s2 { animation: stepPop 5s ease-in-out 1s infinite; }
+    .s3 { animation: stepPop 5s ease-in-out 2s infinite; }
+    .s4 { animation: stepPop 5s ease-in-out 3s infinite; }
+    .s5 { animation: stepPop 5s ease-in-out 4s infinite; }
+    @keyframes stepPop {
+      0%, 100% { stroke-opacity: 0.4; }
+      15%, 25% { stroke-opacity: 1; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="1196" height="181" rx="18" fill="url(#pBg)" stroke="#1e2f52" stroke-width="1.4"/>
+
+  <text x="32" y="32" class="pHdr">// END-TO-END AI &amp; ANALYTICS WORKFLOW</text>
+  <text x="1168" y="32" text-anchor="end" class="stepSub">FROM RAW DATA TO LIVE DECISION</text>
+  <line x1="24" y1="44" x2="1176" y2="44" stroke="#1e2f52" stroke-width="1"/>
+
+  <!-- Pipeline Rail -->
+  <line x1="122" y1="109" x2="1078" y2="109" stroke="#1e2f52" stroke-width="4" stroke-linecap="round"/>
+  <line x1="122" y1="109" x2="1078" y2="109" stroke="url(#lineGrad)" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" values="36;0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Animated Traveling Data Packets -->
+  <circle r="5" fill="#38e1c6" filter="url(#pGlow)">
+    <animateMotion dur="5s" repeatCount="indefinite" begin="0s"><mpath href="#flowTrack"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#ff7ad9" filter="url(#pGlow)">
+    <animateMotion dur="5s" repeatCount="indefinite" begin="2.5s"><mpath href="#flowTrack"/></animateMotion>
+  </circle>
+
+  <!-- Stage 1 -->
+  <g transform="translate(32, 66)">
+    <rect width="180" height="86" rx="14" fill="#0f1c35" stroke="#38e1c6" stroke-width="1.8" class="s1"/>
+    <text x="90" y="25" text-anchor="middle" class="stepNum" fill="#38e1c6">01 • INGEST</text>
+    <text x="90" y="49" text-anchor="middle" class="stepTitle">Data &amp; SQL</text>
+    <text x="90" y="69" text-anchor="middle" class="stepSub">MySQL • CSV • Images</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(271, 66)">
+    <rect width="180" height="86" rx="14" fill="#0f1c35" stroke="#47c4e8" stroke-width="1.8" class="s2"/>
+    <text x="90" y="25" text-anchor="middle" class="stepNum" fill="#47c4e8">02 • PREPARE</text>
+    <text x="90" y="49" text-anchor="middle" class="stepTitle">EDA &amp; Features</text>
+    <text x="90" y="69" text-anchor="middle" class="stepSub">Pandas • Stats • SMOTE</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(510, 66)">
+    <rect width="180" height="86" rx="14" fill="#131c3d" stroke="#6c8cff" stroke-width="1.8" class="s3"/>
+    <text x="90" y="25" text-anchor="middle" class="stepNum" fill="#8aa4ff">03 • MODEL</text>
+    <text x="90" y="49" text-anchor="middle" class="stepTitle">ML / DL / CV</text>
+    <text x="90" y="69" text-anchor="middle" class="stepSub">sklearn • TF/Keras • YOLO</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(749, 66)">
+    <rect width="180" height="86" rx="14" fill="#1a183a" stroke="#b983ff" stroke-width="1.8" class="s4"/>
+    <text x="90" y="25" text-anchor="middle" class="stepNum" fill="#c79bff">04 • EVALUATE</text>
+    <text x="90" y="49" text-anchor="middle" class="stepTitle">Validate &amp; Tune</text>
+    <text x="90" y="69" text-anchor="middle" class="stepSub">AUC • F1 • Recall • FPS</text>
+  </g>
+
+  <!-- Stage 5 -->
+  <g transform="translate(988, 66)">
+    <rect width="180" height="86" rx="14" fill="#231434" stroke="#ff7ad9" stroke-width="1.8" class="s5"/>
+    <text x="90" y="25" text-anchor="middle" class="stepNum" fill="#ff94e0">05 • DEPLOY</text>
+    <text x="90" y="49" text-anchor="middle" class="stepTitle">Apps &amp; BI</text>
+    <text x="90" y="69" text-anchor="middle" class="stepSub">Streamlit • Power BI</text>
+  </g>
+</svg>
